@@ -1,0 +1,7 @@
+# Desktop Goals format: done|HH:MM-HH:MM|Topic
+# done: 0 = pending, 1 = completed (click any row to toggle)
+# Time range is optional (24h like 09:00-10:30 or 12h like 7pm-8:30pm)
+0|09:00-10:00|Review daily priorities
+0|10:30-12:00|Focused deep work session
+0|14:00-15:00|Reading or skill practice
+0|18:00-18:30|Wrap up and plan tomorrow
