@@ -1,0 +1,2 @@
+[Variables]
+SundayWeek=1
