@@ -1,4 +1,4 @@
-# Ageo
+# Desktop Essentials
 
 A Rainmeter desktop skin suite based on **Ageo** by **Connect-R**, customized with live online quotes.
 
@@ -10,11 +10,11 @@ A Rainmeter desktop skin suite based on **Ageo** by **Connect-R**, customized wi
 - **Settings** panel with color picker
 
 ## Setup
-1. Copy the `Ageo` folder into your Rainmeter `Skins` folder (typically `Documents\Rainmeter\Skins\`).
+1. Copy the `Desktop Essentials` folder into your Rainmeter `Skins` folder (typically `Documents\Rainmeter\Skins\`).
 2. Refresh Rainmeter and load any widget `.ini` from Manage Rainmeter.
 3. Open `Settings\Settings.ini` to customize colors, player, weather code, or display name.
 
 ## Notes & Credits
-- Original **Ageo** skin by **Connect-R**.
+- Based on the original **Ageo** skin by **Connect-R**.
 - **RainRGB4** (`@Resources/Addons/RainRGB4.exe`) is copyright **Jeffrey Morley** and distributed under **Creative Commons Attribution-Non-Commercial-Share Alike 3.0** (`RainRGB4Readme.txt` included).
 - Weather in `Time and Date.ini` uses the original legacy `wxdata.weather.com` endpoint with default placeholder `Location=SPXX0050`; that feed may no longer return live data.
