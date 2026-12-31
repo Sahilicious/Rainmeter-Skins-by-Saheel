@@ -1,0 +1,5 @@
+Desktop Countdown
+
+Load CountDownTimer.ini, CountUpTimer.ini, DigitalClock.ini, Stopwatch.ini or Timer.ini in Rainmeter. Open Options from the skin context menu. File and font selectors accept a path or installed font name as text.
+
+Based on Magnumizer’s Countdown Timer. See README.md for credits and licensing.
