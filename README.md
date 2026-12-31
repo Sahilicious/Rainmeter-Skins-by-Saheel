@@ -22,8 +22,3 @@ A collection in progress for anyone looking to upgrade their Windows desktop wit
 3. Refresh Rainmeter and load the skin from Manage Rainmeter.
 4. Follow the skin's instructions for any local settings, dependencies, or API keys.
 
-## Project status
-
-This repository is being prepared. Skin files will be added as their settings, dependencies, and redistribution permissions are reviewed.
-
-Keep personal tasks, locations, and API keys in local settings. Check the credits and license information supplied with each skin before redistributing it.
